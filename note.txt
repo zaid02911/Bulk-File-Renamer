@@ -1,0 +1,29 @@
+# PSEUDOCODE - BULK FILE RENAMER
+
+# 1. FILE DISCOVERY
+#    - Get directory path from user 
+#    - List all files in the directory 
+#    - Filter by file type if specified  
+#    - Display files to user with current names 
+
+# 2. RENAMING STRATEGY
+#    - Choose renaming pattern:
+#      a. Sequential numbering (file_001.jpg, file_002.jpg)
+#      b. Add prefix/suffix (vacation_beach.jpg → summer_vacation_beach.jpg)
+#      c. Replace text (document_v1.txt → document_v2.txt)
+#      d. Custom pattern with variables
+
+# 3. PREVIEW SYSTEM
+#    - Show "Before → After" preview
+#    - Let user confirm before applying
+#    - Count how many files will be affected
+
+# 4. EXECUTION & SAFETY
+#    - Apply changes to actual files
+#    - Create undo log for safety
+#    - Handle errors gracefully (file in use, permissions)
+
+# 5. UNDO FUNCTIONALITY
+#    - Store original filenames
+#    - Allow reverting changes
+#    - Show undo history
